@@ -19,12 +19,21 @@
     "vue": "^3.5.35",
     "vue-router": "^5.1.0"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "esbuild",
+      "sharp"
+    ]
+  },
   "devDependencies": {
     "@nuxt/icon": "^2.2.3",
     "@nuxt/image": "^2.0.0",
     "@tailwindcss/vite": "^4.3.1",
     "oxfmt": "^0.55.0",
     "oxlint": "^1.70.0",
-    "tailwindcss": "^4.3.1"
+    "tailwindcss": "^4.3.1",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.3.5"
   }
 }
