@@ -14,6 +14,8 @@
     "format:check": "oxfmt --check ."
   },
   "dependencies": {
+    "@nuxt/fonts": "0.14.0",
+    "fitty": "^2.4.2",
     "gsap": "^3.15.0",
     "nuxt": "^4.4.8",
     "vue": "^3.5.35",

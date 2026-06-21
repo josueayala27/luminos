@@ -1,0 +1,18 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+
+  "[vue]": {
+    "editor.defaultFormatter": "Vue.volar"
+  },
+
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "oxc.enable": true,
+  "oxc.lint.run": "onSave",
+
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "vue.server.hybridMode": true
+}
